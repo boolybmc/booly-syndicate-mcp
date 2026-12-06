@@ -10,8 +10,8 @@
       }
     }
   },
-  "version": "4.2.0",
-  "x402_endpoints_count": 8,
+  "version": "4.3.0",
+  "x402_endpoints_count": 11,
   "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
   "x402_services": [
     "defi-sentinel ($0.005)",
@@ -21,6 +21,9 @@
     "peptide-intel ($0.006)",
     "prediction-arb ($0.010)",
     "security-audit ($0.015)",
-    "price-glitches ($0.008)"
+    "price-glitches ($0.008)",
+    "gov-surplus ($0.008)",
+    "trust-proof ($0.025)",
+    "claims-recalls ($0.008)"
   ]
 }
