@@ -2,10 +2,24 @@
   "mcpServers": {
     "booly-syndicate-mcp": {
       "command": "python3",
-      "args": ["server.py"],
+      "args": [
+        "server.py"
+      ],
       "env": {
         "BOOLY_GATEWAY_URL": "https://booly-os-private-gateway.onrender.com"
       }
     }
-  }
+  },
+  "version": "4.1.0",
+  "x402_endpoints_count": 7,
+  "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
+  "x402_services": [
+    "defi-sentinel ($0.005)",
+    "osint-pulse ($0.003)",
+    "auto-otd ($0.002)",
+    "security-radar ($0.004)",
+    "peptide-intel ($0.006)",
+    "prediction-arb ($0.010)",
+    "security-audit ($0.015)"
+  ]
 }
