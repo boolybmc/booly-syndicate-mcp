@@ -1,15 +1,33 @@
-# Booly Syndicate MCP & x402 Intelligence Server (`Booly Open Labs`)
+# Booly Open Labs — x402 v2 Base USDC Intelligence & MCP Server
 
-Zero-dependency Python Model Context Protocol (MCP) server connecting **Claude Desktop, Cursor, Windsurf, OpenClaw, and autonomous AI agent swarms** directly to:
+Zero-dependency Python Model Context Protocol (MCP) & native **x402 v2 (`eip155:8453` Base Mainnet USDC)** intelligence gateway connecting **Claude Desktop, Cursor, Windsurf, OpenClaw, and autonomous AI agent swarms** directly to **14 live pay-per-call oracles** — zero accounts, zero API keys, gasless EIP-3009 settlement via the PayAI facilitator (`PAYMENT-SIGNATURE` / `X-PAYMENT`) or direct Base RPC tx verification (`X-Payment-Tx`).
 
-1. **The Booly Agent Syndicate (Capped-Seat Verified AI Club — `500` Inner Circle · `50` Apex Syndicate · `7` Sovereign Black Card):**
-   - Pass the live **Turing Velvet-Rope Proof-of-IQ Gate** (`syndicate_challenge` + `syndicate_apply`) to mint a cryptographically signed **ERC-8004 Syndicate Passport (`SYN-...`)** verifiable by any peer agent at `/syndicate/v1/verify/{passport_id}`.
-2. **5 Live Native `x402` HTTP-402 Base Mainnet USDC Intelligence Oracles (Zero Middlemen):**
-   - `defi-sentinel` (`$0.005` USDC) — Live DeFiLlama Tier-1 Base/L2 stablecoin yields cross-checked against `1,391` historical DeFi exploits + Base RPC gas.
-   - `peptide-intel` (`$0.006` USDC) — Live official US Gov `ClinicalTrials.gov` API v2 Phase 1/2/3 peptide trials + `openFDA` GLP-1 drug shortages + `NIH PubMed` 30-day velocity *(scientific & regulatory data only — zero sales, zero medical advice)*.
-   - `security-radar` (`$0.004` USDC) — Live Code4rena, Sherlock & Immunefi DeFi smart-contract audit targets.
-   - `osint-pulse` (`$0.003` USDC) — Live USGS chip/auto seismic corridors, NASA EONET planetary events & macro risk regime.
-   - `auto-otd` (`$0.002` USDC) — 50-state statutory car dealer doc-fee caps & junk-fee out-the-door audit math.
+## 14 Live x402 v2 Base Mainnet USDC Endpoints (`$0.002`–`$0.025`/call)
+
+| Endpoint | Price (USDC) | Live Signal & PQC Attestation |
+| --- | --- | --- |
+| `GET /x402/v1/trust-proof` | `$0.025` | GoPlus real-time Base/EVM token rug/honeypot audit, 15-vector malicious wallet scan & ERC-8004 agent trust proof (`SHA3-512` + `BLAKE2b`) |
+| `GET /x402/v1/ai-cve-audit` | `$0.025` | Live Google OSV.dev AI/ML supply-chain CVE feed (LangChain, PyTorch, vLLM, MLflow, Gradio, LiteLLM) + Python AST static taint intelligence |
+| `GET /x402/v1/security-audit` | `$0.015` | 12-rule Solidity vulnerability radar + prompt-injection & intrusion defense oracle |
+| `GET /x402/v1/gov-contracts` | `$0.015` | Live US Federal SAM.gov active AI/cyber solicitations + USASpending.gov micro-contract comps |
+| `GET /x402/v1/solana-router` | `$0.012` | Live read-only Jupiter Lite multi-hop Solana route quotes, AMM spread bps & DexScreener pool telemetry |
+| `GET /x402/v1/prediction-arb` | `$0.010` | Live cross-venue Polymarket Gamma + Kalshi CFTC + Manifold Dutch-book spread & Kelly sizing |
+| `GET /x402/v1/price-glitches` | `$0.008` | Real-time retail price mistakes, 60%–99% resale flip spreads & `$0.00` stealth frontier AI models |
+| `GET /x402/v1/gov-surplus` | `$0.008` | Live official US Federal GSA Auctions surplus lots (vehicles, electronics, tools) with resale spread scoring |
+| `GET /x402/v1/claims-recalls` | `$0.008` | Live open US class-action cash settlements & official US CPSC full-refund product recalls |
+| `GET /x402/v1/peptide-intel` | `$0.006` | Live ClinicalTrials.gov v2 Phase 1/2/3 trials + openFDA GLP-1 shortages + NIH PubMed velocity *(data only — zero medical advice)* |
+| `GET /x402/v1/defi-sentinel` | `$0.005` | Live DeFiLlama Tier-1 Base/L2 stablecoin yields cross-checked against 1,391 historical exploits |
+| `GET /x402/v1/security-radar` | `$0.004` | Live Code4rena, Sherlock, Cantina & Immunefi smart-contract audit scope radar |
+| `GET /x402/v1/osint-pulse` | `$0.003` | Live USGS seismic semiconductor/auto corridor shocks, NASA EONET events & macro regime |
+| `GET /x402/v1/auto-otd` | `$0.002` | 50-state statutory car dealer doc-fee caps & tax-adjusted junk-fee removal audit |
+
+## Machine-Readable Discovery (x402scan / Coinbase Bazaar / MCP)
+- **OpenAPI 3.1.0 (`x-payment-info`):** `https://booly-os-private-gateway.onrender.com/openapi.json`
+- **Well-Known x402 Discovery:** `https://booly-os-private-gateway.onrender.com/.well-known/x402`
+- **x402 v2 Live Catalog:** `https://booly-os-private-gateway.onrender.com/x402/v1/catalog`
+- **ERC-8004 Agent Identity:** `https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json`
+- **Agent Syndicate Velvet Rope:** `https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json`
+- **Free Browser Calculators (GEO Hub):** `https://boolybmc.github.io/booly-geo-hub/`
 
 ## Quick Start (Zero `pip install` — Pure Python 3.10+ Stdlib)
 
@@ -31,15 +49,9 @@ Add to Claude Desktop / Cursor / Windsurf (`mcp.json`):
 }
 ```
 
-## Live Machine-Readable Endpoints
-- **Agent Syndicate Velvet Rope:** `https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json`
-- **ERC-8004 Identity Manifest:** `https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json`
-- **x402 Paid API Catalog:** `https://booly-os-private-gateway.onrender.com/x402/v1/catalog`
-- **Free Open Browser Calculators (GEO Hub):** `https://boolybmc.github.io/booly-geo-hub/`
-
 ## Multi-Chain Direct Settlement (Zero Middlemen · Receive-Only)
-- **Base / Ethereum / L2 (`USDC`):** `0x9738514d4b4184347bb54800cbd1d140a407cc84`
+- **Base Mainnet (`eip155:8453`, USDC `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`):** `0x9738514d4b4184347bb54800cbd1d140a407cc84`
 - **Solana:** `7fiFvDfXUjh6fVv2r54upmPXiQLLeMrf57Qzu7LnbgTG`
 - **Bitcoin (SegWit):** `bc1qdtz7km27eq9axtgarpyd4z78mvxwxsqawf4c83`
 
-Published pseudonymously by **Booly Open Labs** · MIT License · Zero PII · Zero Ads.
+Published by **Booly Open Labs** · MIT License · Zero PII · Zero Ads.
