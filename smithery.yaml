@@ -1,0 +1,15 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      gatewayUrl:
+        type: string
+        default: "https://booly-os-private-gateway.onrender.com"
+        description: "Booly Open Labs x402 & Agent Syndicate Gateway URL"
+  commandFunction: |-
+    (config) => ({
+      command: "python3",
+      args: ["server.py"],
+      env: { BOOLY_GATEWAY_URL: config.gatewayUrl || "https://booly-os-private-gateway.onrender.com" }
+    })

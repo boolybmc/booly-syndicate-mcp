@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "booly-syndicate-mcp": {
+      "command": "python3",
+      "args": ["server.py"],
+      "env": {
+        "BOOLY_GATEWAY_URL": "https://booly-os-private-gateway.onrender.com"
+      }
+    }
+  }
+}
