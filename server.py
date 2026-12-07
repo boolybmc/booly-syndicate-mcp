@@ -22,7 +22,7 @@ import urllib.parse
 import urllib.request
 from typing import Any
 
-GATEWAY = os.environ.get("BOOLY_GATEWAY_URL", "https://booly-os-private-gateway.onrender.com").rstrip("/")
+GATEWAY = os.environ.get("BOOLY_GATEWAY_URL", "https://booly-os-gateway-production.up.railway.app").rstrip("/")
 
 X402_SERVICE_IDS = [
     "trust-proof",

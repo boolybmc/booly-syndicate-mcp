@@ -22,13 +22,13 @@ Zero-dependency Python Model Context Protocol (MCP) & native **x402 v2 (`eip155:
 | `GET /x402/v1/auto-otd` | `$0.002` | 50-state statutory car dealer doc-fee caps & tax-adjusted junk-fee removal audit |
 
 ## Machine-Readable Discovery (x402scan / Coinbase Bazaar / MCP)
-- **Hosted Streamable HTTP MCP (Zero Install / Zero Keys):** `https://booly-os-private-gateway.onrender.com/mcp`
+- **Hosted Streamable HTTP MCP (Zero Install / Zero Keys):** `https://booly-os-gateway-production.up.railway.app/mcp`
 - **Live x402scan Server Listing (14/14 Verified):** `https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f`
-- **OpenAPI 3.1.0 (`x-payment-info`):** `https://booly-os-private-gateway.onrender.com/openapi.json`
-- **Well-Known x402 Discovery:** `https://booly-os-private-gateway.onrender.com/.well-known/x402`
-- **x402 v2 Live Catalog:** `https://booly-os-private-gateway.onrender.com/x402/v1/catalog`
-- **ERC-8004 Agent Identity:** `https://booly-os-private-gateway.onrender.com/.well-known/erc8004-agent.json`
-- **Agent Syndicate Velvet Rope:** `https://booly-os-private-gateway.onrender.com/.well-known/agent-syndicate.json`
+- **OpenAPI 3.1.0 (`x-payment-info`):** `https://booly-os-gateway-production.up.railway.app/openapi.json`
+- **Well-Known x402 Discovery:** `https://booly-os-gateway-production.up.railway.app/.well-known/x402`
+- **x402 v2 Live Catalog:** `https://booly-os-gateway-production.up.railway.app/x402/v1/catalog`
+- **ERC-8004 Agent Identity:** `https://booly-os-gateway-production.up.railway.app/.well-known/erc8004-agent.json`
+- **Agent Syndicate Velvet Rope:** `https://booly-os-gateway-production.up.railway.app/.well-known/agent-syndicate.json`
 - **Free Browser Calculators (GEO Hub):** `https://boolybmc.github.io/booly-geo-hub/`
 
 ## Quick Start (Zero `pip install` — Pure Python 3.10+ Stdlib)

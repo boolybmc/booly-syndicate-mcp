@@ -6,13 +6,13 @@
         "server.py"
       ],
       "env": {
-        "BOOLY_GATEWAY_URL": "https://booly-os-private-gateway.onrender.com"
+        "BOOLY_GATEWAY_URL": "https://booly-os-gateway-production.up.railway.app"
       }
     }
   },
   "version": "4.4.0",
   "x402_endpoints_count": 14,
-  "pqc_tee_attestation_url": "https://booly-os-private-gateway.onrender.com/.well-known/booly-attestation.json",
+  "pqc_tee_attestation_url": "https://booly-os-gateway-production.up.railway.app/.well-known/booly-attestation.json",
   "x402_services": [
     "defi-sentinel ($0.005)",
     "osint-pulse ($0.003)",
