@@ -1,8 +1,8 @@
 # Booly Open Labs — x402 v2 Base USDC Intelligence & MCP Server
 
-Zero-dependency Python Model Context Protocol (MCP) & native **x402 v2 (`eip155:8453` Base Mainnet USDC)** intelligence gateway connecting **Claude Desktop, Cursor, Windsurf, OpenClaw, and autonomous AI agent swarms** directly to **14 live pay-per-call oracles** — zero accounts, zero API keys, gasless EIP-3009 settlement via the PayAI facilitator (`PAYMENT-SIGNATURE` / `X-PAYMENT`) or direct Base RPC tx verification (`X-Payment-Tx`).
+Zero-dependency Python Model Context Protocol (MCP) & native **x402 v2 (`eip155:8453` Base Mainnet USDC)** intelligence gateway connecting **Claude Desktop, Cursor, Windsurf, OpenClaw, and autonomous AI agent swarms** directly to **17 live pay-per-call oracles (19 Hosted `/mcp` tools)** — zero accounts, zero API keys, gasless EIP-3009 settlement via the PayAI facilitator (`PAYMENT-SIGNATURE` / `X-PAYMENT`) or direct Base RPC tx verification (`X-Payment-Tx`).
 
-## 14 Live x402 v2 Base Mainnet USDC Endpoints (`$0.002`–`$0.025`/call)
+## 17 Live x402 v2 Base Mainnet USDC Endpoints & 19 Hosted `/mcp` Tools (`$0.002`–`$0.025`/call)
 
 | Endpoint | Price (USDC) | Live Signal & PQC Attestation |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ Zero-dependency Python Model Context Protocol (MCP) & native **x402 v2 (`eip155:
 
 ## Machine-Readable Discovery (x402scan / Coinbase Bazaar / MCP)
 - **Hosted Streamable HTTP MCP (Zero Install / Zero Keys):** `https://booly-os-gateway-production.up.railway.app/mcp`
-- **Live x402scan Server Listing (14/14 Verified):** `https://www.x402scan.com/server/66d5ad95-c2b2-4f43-9909-16e5c446ce4f`
+- **Live x402scan Server Listing (14/14 Verified):** `https://www.x402scan.com/server/58f09bf8-2b79-4009-b216-f9b3ad6691af`
 - **OpenAPI 3.1.0 (`x-payment-info`):** `https://booly-os-gateway-production.up.railway.app/openapi.json`
 - **Well-Known x402 Discovery:** `https://booly-os-gateway-production.up.railway.app/.well-known/x402`
 - **x402 v2 Live Catalog:** `https://booly-os-gateway-production.up.railway.app/x402/v1/catalog`
@@ -57,3 +57,16 @@ Add to Claude Desktop / Cursor / Windsurf (`mcp.json`):
 - **Bitcoin (SegWit):** `bc1qdtz7km27eq9axtgarpyd4z78mvxwxsqawf4c83`
 
 Published by **Booly Open Labs** · MIT License · Zero PII · Zero Ads.
+
+
+### Newly Added Blue-Ocean Paid Endpoints (`v2.0.0`)
+| Endpoint | MCP Tool | Price (USDC) | What It Delivers |
+| --- | --- | --- | --- |
+| `GET /x402/v1/mcp-firewall` | `booly_mcp_firewall` | `$0.020` | Cryptographic MCP tool-description prompt-injection, secret-exfiltration & schema rug-pull firewall |
+| `GET /x402/v1/micro-grants-arb` | `booly_micro_grants_arb` | `$0.015` | Live US Federal FAR 13.201 sub-`$10k` no-bid micro-purchases, SAM.gov AI RFPs, Grants.gov & `$258k+` non-dilutive credits |
+| `GET /x402/v1/blue-ocean-radar` | `booly_blue_ocean_radar` | `$0.020` | Cross-market synthesis of zero-competition cash plays (escrowed USDC bounties, uncollected CPSC/class actions, Midwest GSA flips) |
+
+### Dual-Rail Auth & Free Live Playground
+- **Try Live Free (No Sign-Up):** [https://booly-os-gateway-production.up.railway.app/store#live-playground](https://booly-os-gateway-production.up.railway.app/store#live-playground)
+- **Self-Serve API Keys (Base USDC, Solana SPL USDC & Card):** Send `X-Booly-Api-Key: bly_live_...` on REST or `/mcp`
+- **Discovery Cards:** [`/llms.txt`](https://booly-os-gateway-production.up.railway.app/llms.txt) · [`/.well-known/x402`](https://booly-os-gateway-production.up.railway.app/.well-known/x402) · [`/.well-known/agent.json`](https://booly-os-gateway-production.up.railway.app/.well-known/agent.json) · [`/.well-known/mcp/server-card.json`](https://booly-os-gateway-production.up.railway.app/.well-known/mcp/server-card.json)

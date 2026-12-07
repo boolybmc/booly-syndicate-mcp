@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.boolybmc/booly-open-labs-mcp",
+  "description": "19 live PQC-attested (SHA3-512+BLAKE2b) MCP tools: MCP Tool-Poisoning Firewall, Google OSV AI/ML CVEs, US Federal FAR 13.201 micro-purchases, SAM.gov RFPs, GSA surplus auctions, 50-state car dealer OTD audits & GoPlus Web3 safety. Supports x402 v2 Base USDC and X-Booly-Api-Key.",
+  "repository": {
+    "url": "https://github.com/boolybmc/booly-syndicate-mcp",
+    "source": "github"
+  },
+  "version": "2.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://booly-os-gateway-production.up.railway.app/mcp"
+    }
+  ]
+}
