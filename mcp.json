@@ -10,8 +10,8 @@
       }
     }
   },
-  "version": "4.4.0",
-  "x402_endpoints_count": 14,
+  "version": "4.6.0",
+  "x402_endpoints_count": 18,
   "pqc_tee_attestation_url": "https://booly-os-gateway-production.up.railway.app/.well-known/booly-attestation.json",
   "x402_services": [
     "defi-sentinel ($0.005)",
@@ -27,6 +27,11 @@
     "claims-recalls ($0.008)",
     "ai-cve-audit ($0.025)",
     "gov-contracts ($0.015)",
-    "solana-router ($0.012)"
+    "solana-router ($0.012)",
+    "mcp-firewall ($0.020)",
+    "micro-grants-arb ($0.015)",
+    "blue-ocean-radar ($0.020)",
+    "oracle-arena ($0.025)"
   ]
 }
+
